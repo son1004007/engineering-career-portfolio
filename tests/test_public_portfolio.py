@@ -98,6 +98,16 @@ class PublicPortfolioTest(unittest.TestCase):
         self.assertNotIn("case-card__id", case_card)
         self.assertNotIn("status-legend", blog)
 
+    def test_work_projects_precede_independent_samples(self) -> None:
+        home = (PROJECT_ROOT / "index.md").read_text(encoding="utf-8")
+        self.assertLess(home.index('id="flagship"'), home.index('id="evidence"'))
+        for term in ("Excel 업로드", "Python 데이터 처리", "SQL / DB 저장", "Java/Spring 웹서비스"):
+            self.assertIn(term, home)
+        self.assertNotIn("OpsMate", home)
+        for project in ("research", "education", "parking", "agent"):
+            self.assertIn(f'id="{project}-project"', home)
+        self.assertIn("실제 기업 도입 성과가 아닙니다", home)
+
     def test_mobile_baseline_and_published_status_are_user_facing(self) -> None:
         layout = (PROJECT_ROOT / "_layouts" / "default.html").read_text(
             encoding="utf-8"

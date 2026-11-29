@@ -4,14 +4,14 @@ page_description: "업무 요구사항을 안전한 백엔드 시스템으로 �
 permalink: /
 ---
 
-<section class="hero" aria-labelledby="hero-title">
+<section class="hero" id="about" aria-labelledby="hero-title">
   <div class="shell hero__grid">
     <div>
       <p class="eyebrow">Backend / AI Integration / Reliable Systems</p>
-      <h1 id="hero-title"><em>업무 요구사항을 실제로 작동하는 백엔드 시스템으로</em> 구현합니다.</h1>
-      <p class="hero__lead">데이터, 권한, 처리 상태와 실패 조건을 명확하게 설계하고, AI 기능은 서버의 검증과 사람의 승인 안에서 실제 업무와 연결합니다. Java/Spring과 Python/FastAPI를 업무 특성에 따라 사용하며, 두 기술 축 모두 회사 코드와 독립된 공개 구현과 실행 검증으로 보여드립니다.</p>
+      <h1 id="hero-title"><em>AI와 데이터로 실제 업무를 개선하는</em> 백엔드 개발자입니다.</h1>
+      <p class="hero__lead">현업 요구를 분석하고 Python으로 데이터를 처리하며 AI, API, DB와 Java/Spring 웹서비스를 연결합니다. 기능 구현부터 결과 검증까지 책임 범위를 명확히 하고 업무에 활용할 수 있는 결과를 만듭니다.</p>
       <div class="button-row">
-        <a class="button" href="{{ '/#evidence' | relative_url }}">실제 검증 보기</a>
+        <a class="button" href="{{ '/#flagship' | relative_url }}">대표 실무 프로젝트 보기</a>
         <a class="button button--secondary" href="{{ '/HOW_I_ENGINEER/' | relative_url }}">개발 방식 보기</a>
       </div>
     </div>
@@ -33,6 +33,75 @@ permalink: /
         </div>
       </dl>
     </aside>
+  </div>
+</section>
+
+<section class="section section--soft" id="flagship" aria-labelledby="flagship-title">
+  <div class="shell">
+    <div class="section-heading"><div><p class="eyebrow">대표 실무 프로젝트</p><h2 id="flagship-title">AI와 데이터를 실제 업무에 연결한 경험</h2></div><p>본인 담당 기능과 업무 기여를 먼저 소개합니다. 고객명과 내부 자료는 비공개로 유지합니다.</p></div>
+    <article class="project-panel" id="research-project">
+      <div class="project-panel__main">
+        <p class="eyebrow">제조 연구개발 / 실무</p>
+        <h3>논문과 특허 검색 및 검토 업무를 자동화</h3>
+        <p><strong>업무 문제:</strong> 연구자가 소재 개발에 필요한 자료를 찾아 검토해야 했습니다.</p>
+        <p><strong>직접 수행:</strong> 자연어 검색 조건을 구조화하고 외부 문헌 API, AI 관련성 검토, 사용자 선택과 원문 확보 기능을 연결했습니다.</p>
+        <p class="case-card__focus"><strong>업무 기여:</strong> 연구 자료 수집과 검토를 지원하여 소재 개발 및 검증 업무 효율 개선에 기여했습니다.</p>
+        <p><strong>사용 기술:</strong> Python, LLM, 외부 API, SQL</p>
+        <a class="text-link" href="{{ '/cases/work-projects/' | relative_url }}#research">담당 범위와 검증 보기</a>
+      </div>
+      <div class="project-panel__flow">
+        <h4>업무 처리 흐름</h4>
+        <ol class="flow-list"><li>자연어 요구</li><li>문헌 검색</li><li>AI 관련성 검토</li><li>사용자 선택</li></ol>
+      </div>
+    </article>
+
+    <article class="project-panel" id="education-project">
+      <div class="project-panel__main">
+        <p class="eyebrow">대학 학생 관리 / 실무</p>
+        <h3>교직원의 자연어 질문을 학생 데이터 조회로 연결</h3>
+        <p><strong>업무 문제:</strong> 교직원이 SQL 작성 없이 필요한 학생 정보를 확인할 수 있어야 했습니다.</p>
+        <p><strong>직접 수행:</strong> Python/FastAPI 기반 Text2SQL을 구현하고 업무 질문 13개로 모델 4종을 비교한 뒤 별도 질문 29개로 재검증했습니다.</p>
+        <p class="case-card__focus"><strong>업무 기여:</strong> 학생 정보 활용과 맞춤형 지원 업무에 기여했습니다.</p>
+        <p><strong>사용 기술:</strong> Python, FastAPI, LLM, PostgreSQL</p>
+        <a class="text-link" href="{{ '/cases/work-projects/' | relative_url }}#education">담당 범위와 검증 보기</a>
+      </div>
+      <div class="project-panel__flow">
+        <h4>업무 처리 흐름</h4>
+        <ol class="flow-list"><li>자연어 질문</li><li>SQL 생성</li><li>읽기 전용 검증</li><li>조회 결과 제공</li></ol>
+      </div>
+    </article>
+
+    <article class="project-panel" id="parking-project">
+      <div class="project-panel__main">
+        <p class="eyebrow">교통시설 운영 / 주차수요예측 실무</p>
+        <h3>Excel 입력부터 주차수요예측 웹서비스까지 연결</h3>
+        <p><strong>업무 문제:</strong> 주차수요예측 업무 데이터를 Excel로 입력하고 웹에서 활용할 수 있는 연계 기능이 필요했습니다.</p>
+        <p><strong>직접 수행:</strong> 업로드 데이터를 Python으로 처리하고 SQL로 DB에 저장하도록 구현했습니다. Java/Spring 웹서비스에서 데이터를 활용하도록 연계했습니다.</p>
+        <p class="case-card__focus"><strong>업무 기여:</strong> 파일 입력, 데이터 저장, 웹서비스 제공을 하나의 업무 흐름으로 연결하여 담당자의 데이터 활용을 지원했습니다.</p>
+        <p><strong>사용 기술:</strong> Python, Excel, SQL, Java, Spring</p>
+        <a class="text-link" href="{{ '/cases/work-projects/' | relative_url }}#parking">담당 범위와 검증 보기</a>
+      </div>
+      <div class="project-panel__flow">
+        <h4>업무 처리 흐름</h4>
+        <ol class="flow-list"><li>Excel 업로드</li><li>Python 데이터 처리</li><li>SQL / DB 저장</li><li>Java/Spring 웹서비스</li></ol>
+      </div>
+    </article>
+
+    <article class="project-panel" id="agent-project">
+      <div class="project-panel__main">
+        <p class="eyebrow">AI 분석 서비스 / 실무 구성요소</p>
+        <h3>AI 분석 작업과 결과 파일을 분리하고 추적</h3>
+        <p><strong>업무 문제:</strong> 분석 결과가 섞이거나 생성 경위를 확인할 수 없는 문제를 예방해야 했습니다.</p>
+        <p><strong>직접 수행:</strong> 작업별 workspace, 안전한 저장 경로, artifact 및 manifest 저장 구조를 구현하고 경로 탈출 방지 관련 테스트를 수행했습니다.</p>
+        <p class="case-card__focus"><strong>업무 기여:</strong> 작업별 산출물과 생성 이력을 추적할 수 있는 구성요소를 마련했습니다.</p>
+        <p><strong>사용 기술:</strong> Python, FastAPI 계열 schema, pytest</p>
+        <a class="text-link" href="{{ '/cases/work-projects/' | relative_url }}#agent">담당 범위와 검증 보기</a>
+      </div>
+      <div class="project-panel__flow">
+        <h4>업무 처리 흐름</h4>
+        <ol class="flow-list"><li>분석 작업</li><li>작업 공간 분리</li><li>산출물 저장</li><li>생성 이력 추적</li></ol>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -86,24 +155,12 @@ permalink: /
     <div class="section-heading">
       <div>
         <p class="eyebrow">공개 검증</p>
-        <h2 id="evidence-title">몇 개를 테스트했는지보다 무엇을 실제로 확인했는지 보여드립니다.</h2>
+        <h2 id="evidence-title">공개 코드로 구현 역량을 추가 확인할 수 있습니다.</h2>
       </div>
-      <p>실제 모델, 실패 조건, 권한 경계와 실행 환경처럼 채용 검토자가 다시 확인할 수 있는 범위를 우선합니다.</p>
+      <p>합성 데이터를 사용한 독립 재현 및 테스트 자료입니다. 실제 기업 도입 성과가 아닙니다.</p>
     </div>
 
     <div class="card-grid">
-      <article class="case-card">
-        <div class="case-card__topline"><span class="status-badge status-badge--sample-verified">실제 모델 E2E</span></div>
-        <h3>OpsMate Local: 실제 LLM 핵심 업무 시나리오 9건 전건 성공</h3>
-        <p>Ollama `gemma3:12b`를 사용해 구매 요청부터 초안 생성까지의 핵심 합성 시나리오를 실제 모델로 실행했습니다.</p>
-        <p class="case-card__focus"><strong>실패 경계:</strong> 잘못된 모델 출력이나 모델 장애가 중요한 데이터 저장으로 이어지지 않게 차단</p>
-      </article>
-      <article class="case-card">
-        <div class="case-card__topline"><span class="status-badge status-badge--sample-verified">외부 접속 검증</span></div>
-        <h3>사용자 작업 분리와 외부 노출 차단 확인</h3>
-        <p>실제 Internet HTTPS 경로에서 서로 다른 사용자의 작업이 섞이지 않는지, 과도한 요청이 차단되는지, DB와 모델이 외부에 직접 노출되지 않는지 확인했습니다.</p>
-        <p class="case-card__focus"><strong>복구:</strong> 서비스를 닫고 같은 검증 버전으로 다시 열 수 있는지까지 확인</p>
-      </article>
       <article class="case-card">
         <div class="case-card__topline"><span class="status-badge status-badge--sample-verified">Python / PostgreSQL E2E</span></div>
         <h3>Text2SQL Workspace: 사용자 격리와 읽기 전용 DB 경계를 실제 runtime에서 검증</h3>
@@ -117,43 +174,6 @@ permalink: /
         <p class="case-card__focus"><strong>검증:</strong> 정상 흐름과 함께 권한 오류, 기간 경계, 잘못된 설정과 상태 불일치를 자동 테스트</p>
       </article>
     </div>
-  </div>
-</section>
-
-<section class="section section--soft" id="flagship" aria-labelledby="flagship-title">
-  <div class="shell">
-    <div class="section-heading">
-      <div>
-        <p class="eyebrow">대표 프로젝트</p>
-        <h2 id="flagship-title">AI는 초안을 돕고, 서버는 중요한 규칙을 지킵니다.</h2>
-      </div>
-      <p>`OpsMate Local`은 구매 요청부터 승인과 발주까지의 백엔드 업무 흐름에 AI 초안 생성을 연결한 프로젝트입니다.</p>
-    </div>
-
-    <article class="project-panel">
-      <div class="project-panel__main">
-        <p class="eyebrow">Controlled AI Integration</p>
-        <h3>AI의 결과를 그대로 저장하거나 업무 결정으로 사용하지 않습니다.</h3>
-        <p>AI는 요청을 이해하고 초안을 제안하지만, 사용자 권한, 상태 변경, 중복 방지와 발주는 서버가 최종 검증합니다. 모델이 잘못된 결과를 반환하거나 사용할 수 없으면 중요한 처리를 진행하지 않습니다.</p>
-        <p><strong>기술적으로:</strong> Spring Boot, Spring Security, JPA/PostgreSQL, local LLM adapter, RBAC, idempotency, fail-closed, audit event, isolated session workspace를 적용했습니다.</p>
-        <div class="button-row">
-          <a class="button" href="{{ '/02_projects/opsmate-local/' | relative_url }}">프로젝트와 코드 보기</a>
-          <a class="text-link" href="{{ '/blog/2026/08/03/llm-transaction-boundaries/' | relative_url }}">설계 판단 읽기</a>
-        </div>
-      </div>
-      <div class="project-panel__flow">
-        <h4>업무 흐름</h4>
-        <ol class="flow-list">
-          <li>자연어 구매 요청</li>
-          <li>서버가 정책 근거 조회</li>
-          <li>AI가 초안 제안</li>
-          <li>사람이 승인 또는 반려</li>
-          <li>서버가 승인된 요청만 발주</li>
-          <li>누가 무엇을 했는지 감사 기록</li>
-        </ol>
-        <p class="status-note"><strong>확인한 범위:</strong> 실제 모델 E2E, 내부 배포와 네트워크 경계, Internet HTTPS의 사용자 작업 분리, rate limit, 비노출, close/reopen을 확인했습니다. 장기 production SLA는 주장하지 않습니다.</p>
-      </div>
-    </article>
   </div>
 </section>
 
@@ -198,7 +218,7 @@ permalink: /
   <div class="shell">
     <div class="section-heading">
       <div>
-        <p class="eyebrow">실무 문제 해결 사례</p>
+        <p class="eyebrow">독립 공개 기술 검증</p>
         <h2 id="cases-title">프레임워크보다 해결한 문제와 실패 조건을 먼저 설명합니다.</h2>
       </div>
       <p>회사 코드와 데이터를 공개하지 않고 직접 담당한 문제를 일반화해 독립 샘플과 테스트로 재현했습니다.</p>

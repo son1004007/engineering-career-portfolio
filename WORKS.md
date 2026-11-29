@@ -36,6 +36,10 @@
 | `W13` | capability-first 첫 화면 재구성 | README·Pages·strategy·AI context | HR role clarity + evidence hierarchy | `verified` |
 | `W14` | Python/FastAPI Data / AI Service Integration 공개 증거 | Text2SQL Workspace + case study + evidence | independent runtime evidence + portfolio regression + Pages | `published` |
 
+## 2026-11-29 실무 성과 중심 홈 개편
+
+- [실무 프로젝트 설명](03_portfolio/case-studies/work-projects.md)과 홈에 업무 문제, 직접 수행, 업무 기여 및 개념 흐름을 배치. 기존 개인 프로젝트 소스와 검증 이력 보존. Pages verify/build/deploy 및 실제 공개 응답 확인은 별도 gate.
+
 ## 핵심 검증 기록
 
 ### W03 — 사용자 로그인·권한 통합 — `published`

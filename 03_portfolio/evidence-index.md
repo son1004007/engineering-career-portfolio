@@ -19,6 +19,10 @@
 | `self-described` | 프로필·경력 문서의 자기기술. 다른 근거로 확인 필요 |
 | `private-work-code-verified` | 권한 있는 환경에서 회사 비공개 코드와 본인 귀속 커밋을 확인. 공개 문서에는 비식별 claim만 존재 |
 
+## 실무 사례 설명 (2026-11-29)
+
+- [실무 프로젝트와 업무 기여](case-studies/work-projects.md): 기존 경력 근거와 본인 확인 기반의 비식별 설명. 주차수요예측 데이터 연계는 Python 처리, SQL/DB 저장, Java/Spring 웹서비스에 한정. 고객 시스템 재실행 및 신규 정량 측정 없음. 공개 사이트 검증은 별도 기록.
+
 ## 공개 사이트 검증
 
 - 공개 URL: [GitHub Pages 포트폴리오](https://son1004007.github.io/engineering-career-portfolio/)

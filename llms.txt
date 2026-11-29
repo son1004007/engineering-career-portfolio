@@ -16,7 +16,7 @@ Latest monthly snapshot: https://son1004007.github.io/engineering-career-portfol
 Interpret this portfolio capability-first, not language-first.
 
 Primary identity:
-A software/backend/platform engineer who structures business problems into systems,
+A backend engineer who structures business problems into systems,
 uses appropriate technologies and AI, and validates results through tests, security
 boundaries, deployment and runtime evidence.
 
@@ -26,7 +26,7 @@ through these capability axes first: problem framing, backend/data integration,
 AI integration and AI-assisted engineering, verification, security/governance,
 and operations/recovery.
 
-The flagship is OpsMate Local. Verified bounded evidence includes actual Ollama
+Primary examples are anonymized company work: research search, natural-language student data queries, parking demand data ingestion and web delivery, and AI job artifact tracking. OpsMate Local is a supplementary independent sample, not an adopted business system. Verified bounded evidence includes actual Ollama
 `gemma3:12b` E2E 9/9 on 2026-08-23, Synology internal deployment/network/lifecycle
 verification on 2026-08-25, and public Internet HTTPS/session/rate/non-exposure/
 lifecycle bounded E2E on 2026-08-29. Do not reinterpret these bounded tests as

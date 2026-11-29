@@ -1,10 +1,19 @@
 # Backend Engineer - AI Integration & Reliable Systems
 
-[공개 포트폴리오 보기](https://son1004007.github.io/engineering-career-portfolio/)
+[공개 포트폴리오 보기](https://son1004007.github.io/engineering-career-portfolio/) | [문서 목차](DOC_INDEX.md)
 
 업무 요구사항을 **데이터, 권한, 처리 상태와 실패 조건이 명확한 백엔드 시스템으로 구현**합니다.
 
 AI 기능은 결과를 그대로 신뢰하지 않고 서버의 검증과 사람의 승인 안에서 실제 업무와 연결합니다. Java/Spring과 Python/FastAPI를 업무 특성에 따라 사용해 왔으며, 두 기술 축 모두 회사 코드와 독립된 공개 재현 프로젝트로 검증합니다. SQL, PostgreSQL, Docker와 LLM은 필요한 문제를 해결하기 위한 도구로 사용하며, 자동 테스트와 실제 실행 환경 검증으로 동작 범위와 실패 조건을 확인합니다.
+
+## 대표 실무 프로젝트
+
+- [논문과 특허 검색 및 검토 업무를 자동화](03_portfolio/case-studies/work-projects.md#research)
+- [교직원의 자연어 질문을 학생 데이터 조회로 연결](03_portfolio/case-studies/work-projects.md#education)
+- [Excel 입력부터 주차수요예측 웹서비스까지 연결](03_portfolio/case-studies/work-projects.md#parking)
+- [AI 분석 작업과 결과 파일을 분리하고 추적](03_portfolio/case-studies/work-projects.md#agent)
+
+실무에서 직접 담당한 기능과 업무 기여를 먼저 소개합니다. 개인 프로젝트 및 독립 공개 검증은 기업 도입 성과가 아닌 보조 자료입니다.
 
 ## 제가 잘하는 일
 
@@ -17,7 +26,7 @@ AI 기능은 결과를 그대로 신뢰하지 않고 서버의 검증과 사람�
 | 실제 동작 검증 | 정상 상황뿐 아니라 실패, 권한, 중복과 외부 장애까지 확인합니다 | unit/integration/E2E, regression, eval |
 | 배포와 복구 | 개발한 시스템을 실행하고 상태를 확인하며 문제가 생기면 복구할 수 있게 합니다 | Linux, Docker, Tomcat, Nginx, CI/CD, health check, rollback |
 
-## 공개 검증으로 확인한 것
+## 보조 자료: 공개 검증으로 확인한 것
 
 - `OpsMate Local`: 실제 Ollama `gemma3:12b` 모델로 9개 핵심 업무 시나리오 E2E 전건 성공
 - `OpsMate Local`: `2026-08-29` 실제 Internet HTTPS 경로에서 사용자 작업 분리, rate limit, DB/model 비노출, close/reopen 검증
@@ -27,9 +36,9 @@ AI 기능은 결과를 그대로 신뢰하지 않고 서버의 검증과 사람�
 
 각 결과는 해당 프로젝트의 공개 evidence와 테스트 결과에서 다시 확인할 수 있습니다. 작은 합성 평가 결과나 실제 모델 응답시간 같은 수치는 검증 범위 안에서만 사용하고, 장기 SLA, 대규모 사용자 운영, 실제 회사 운영 성능처럼 확인하지 않은 범위는 주장하지 않습니다.
 
-## 대표 작업
+## 독립 공개 프로젝트 (구현 검증 자료)
 
-### 1. AI가 업무를 대신 결정하지 않도록 통제한 백엔드 시스템 - OpsMate Local
+### 1. 개인 기술 검증 사례 - OpsMate Local
 
 자연어 구매 요청에 AI가 초안을 제안하되, 권한 확인, 업무 상태 변경, 승인과 발주는 서버가 최종 통제하도록 만든 Spring Boot 프로젝트입니다.
 

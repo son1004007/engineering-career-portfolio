@@ -1,5 +1,9 @@
 # AI Context for Engineering Career Portfolio
 
+## 2026-11-29 실무 성과 중심 공개 구성
+
+대표 실무 프로젝트에서 업무 문제, 개인 담당 기능, 업무 기여를 먼저 보여준다. 제조 연구자료 검색, 대학 자연어 데이터 조회, 주차수요예측 데이터 연계, AI 분석 작업 추적을 우선 소개한다. 고객 식별자는 비공개 유지. 독립 샘플과 기술 검증은 보조 자료이며 기업 도입 성과와 구분한다. OpsMate는 대표 화면에서 제외하되 기존 공개 코드와 검증 기록은 보존한다. 신규 프로젝트는 실제 구현 및 활용 결과 확인 후 대표 사례로 검토한다. 과거 대표 프로젝트 우선순위보다 이 결정이 우선한다. [실무 프로젝트](03_portfolio/case-studies/work-projects.md)
+
 > 이 저장소 URL만 받은 AI는 `README.md`, `HOW_I_ENGINEER.md`, 이 문서, [`WORKS.md`](WORKS.md), [`PORTFOLIO_COMPLETION_PLAN.md`](PORTFOLIO_COMPLETION_PLAN.md), [`03_portfolio/portfolio-strategy.md`](03_portfolio/portfolio-strategy.md), [`03_portfolio/case-study-index.md`](03_portfolio/case-study-index.md), [`03_portfolio/evidence-index.md`](03_portfolio/evidence-index.md)를 먼저 읽습니다.
 
 - 기준일: `2026-08-31`

@@ -5,6 +5,10 @@
 - 전략: [`portfolio-strategy.md`](portfolio-strategy.md)
 - 회사 근거 규칙: [`../evidence/company-github/README.md`](../evidence/company-github/README.md)
 
+## 2026-11-29 대표 실무 사례
+
+- [실무 프로젝트와 업무 기여](case-studies/work-projects.md): 비식별 업무 문제, 개인 기여 및 검증 경계. 주차수요예측 Python/SQL/Java 연계는 본인 확인. 새 공개 재현 구현이나 운영 재검증을 주장하지 않음. Pages 배포 검증 별도.
+
 ## 현재 실행 대상
 
 - `CS-JAVA-01`, `CS-JAVA-02`, `CS-JAVA-03`, `CS-JAVA-06`, `CS-AI-01`의 독립 공개 evidence는 모두 publication gate를 충족했습니다.

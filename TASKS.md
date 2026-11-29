@@ -15,6 +15,11 @@ The active execution ledger and verification evidence are maintained in [`WORKS.
 
 ---
 
+## 2026-11-29 현재 우선순위
+
+- 실무 프로젝트 중심 홈과 [사례 설명](03_portfolio/case-studies/work-projects.md)의 Pages 배포 및 공개 응답 검증.
+- 신규 프로젝트는 구현과 실제 업무 활용이 확인된 후 대표 사례로 추가 검토. 기존 개인 검증 자료는 보조 영역으로 유지.
+
 ## Current Tasks
 
 완료된 공개 작업의 명령·결과는 [`WORKS.md`](WORKS.md)에 기록합니다. 현재 장기 작업 순서는 다음과 같습니다.
