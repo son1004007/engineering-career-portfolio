@@ -1,6 +1,7 @@
 # Portfolio document index
 
 - [Public landing source](index.md)
+- [Public work and technical cases](blog.md)
 - [Representative work projects](03_portfolio/case-studies/work-projects.md)
 - [Case study index](03_portfolio/case-study-index.md)
 - [Evidence index](03_portfolio/evidence-index.md)

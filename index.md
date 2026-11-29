@@ -77,7 +77,8 @@ permalink: /
         <h3>Excel 입력부터 주차수요예측 웹서비스까지 연결</h3>
         <p><strong>업무 문제:</strong> 주차수요예측 업무 데이터를 Excel로 입력하고 웹에서 활용할 수 있는 연계 기능이 필요했습니다.</p>
         <p><strong>직접 수행:</strong> 업로드 데이터를 Python으로 처리하고 SQL로 DB에 저장하도록 구현했습니다. Java/Spring 웹서비스에서 데이터를 활용하도록 연계했습니다.</p>
-        <p class="case-card__focus"><strong>업무 기여:</strong> 파일 입력, 데이터 저장, 웹서비스 제공을 하나의 업무 흐름으로 연결하여 담당자의 데이터 활용을 지원했습니다.</p>
+        <p class="case-card__focus"><strong>업무 기여:</strong> 담당자가 Excel로 입력한 데이터를 DB에 저장하고 웹에서 활용할 수 있는 업무 흐름을 구현했습니다.</p>
+        <p><strong>추가 검증 경험:</strong> 같은 데이터 분석 사업의 화면, 다운로드 파일, 이력 조회 및 DB 결과를 비교하고 불일치 원인을 분석해 담당 기능을 수정했습니다.</p>
         <p><strong>사용 기술:</strong> Python, Excel, SQL, Java, Spring</p>
         <a class="text-link" href="{{ '/cases/work-projects/' | relative_url }}#parking">담당 범위와 검증 보기</a>
       </div>
@@ -102,6 +103,17 @@ permalink: /
         <ol class="flow-list"><li>분석 작업</li><li>작업 공간 분리</li><li>산출물 저장</li><li>생성 이력 추적</li></ol>
       </div>
     </article>
+  </div>
+</section>
+
+<section class="section" id="additional-work" aria-labelledby="additional-work-title">
+  <div class="shell">
+    <div class="section-heading"><div><p class="eyebrow">업무시스템 개발</p><h2 id="additional-work-title">데이터 품질과 안전한 업무 연계</h2></div><p>AI 서비스 개발에도 필요한 기존 업무시스템과 데이터 처리 경험입니다.</p></div>
+    <div class="card-grid">
+      <article class="case-card"><p class="eyebrow">물류관리</p><h3>입출고 수량의 정확성 개선</h3><p>Oracle 데이터와 SQL을 분석해 수량 오류를 수정하고 일별 입출고 통계 화면을 개발했습니다.</p><a class="text-link" href="{{ '/cases/work-projects/' | relative_url }}#logistics">업무 기여 보기</a></article>
+      <article class="case-card"><p class="eyebrow">대학 업무시스템</p><h3>사용자별 안전한 데이터 접근</h3><p>Spring Security와 SSO 연계, 역할별 화면 접근 및 데이터 조회 조건을 구현하고 확인했습니다.</p><a class="text-link" href="{{ '/cases/work-projects/' | relative_url }}#access">업무 기여 보기</a></article>
+      <article class="case-card"><p class="eyebrow">공공 데이터</p><h3>외부 데이터 수집부터 API 제공까지</h3><p>Python으로 외부 API를 수집하고 DB에 적재한 뒤 Java/Spring 조회 API로 제공했습니다.</p><a class="text-link" href="{{ '/cases/work-projects/' | relative_url }}#data-api">업무 기여 보기</a></article>
+    </div>
   </div>
 </section>
 

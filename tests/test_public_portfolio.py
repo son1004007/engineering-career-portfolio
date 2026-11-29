@@ -108,6 +108,19 @@ class PublicPortfolioTest(unittest.TestCase):
             self.assertIn(f'id="{project}-project"', home)
         self.assertIn("실제 기업 도입 성과가 아닙니다", home)
 
+    def test_blog_separates_work_from_public_samples(self) -> None:
+        blog = (PROJECT_ROOT / "blog.md").read_text(encoding="utf-8")
+        work = (CASE_STUDIES / "work-projects.md").read_text(encoding="utf-8")
+        home = (PROJECT_ROOT / "index.md").read_text(encoding="utf-8")
+        self.assertLess(blog.index('id="work-experience"'), blog.index('id="independent-samples"'))
+        self.assertNotIn("OpsMate", blog)
+        for anchor in ("research", "education", "parking", "agent"):
+            self.assertIn(f"#{anchor}", blog)
+            self.assertIn(f'id="{anchor}"', work)
+        for anchor in ("logistics", "access", "data-api"):
+            self.assertIn(f"#{anchor}", home)
+            self.assertIn(f'id="{anchor}"', work)
+
     def test_mobile_baseline_and_published_status_are_user_facing(self) -> None:
         layout = (PROJECT_ROOT / "_layouts" / "default.html").read_text(
             encoding="utf-8"
